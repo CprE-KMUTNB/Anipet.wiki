@@ -76,7 +76,9 @@
 ![image](https://user-images.githubusercontent.com/99652577/184173530-91b38d4f-f7bd-4146-b459-7b6b8a39708d.png)
 
 7.จากนั้นให้ทำการปรับแต่งค่า user.name และ user.email ด้วยคำสั่ง
-git config --global user.name “ชื่อตามต้องการ” 
+
+git config --global user.name “ชื่อตามต้องการ”
+
 git config --global user.email “อีเมลที่เราใช้สมัคร GitHub Account”
  
 
@@ -106,6 +108,7 @@ git config --global user.email “อีเมลที่เราใช้ส�
 ![image](https://user-images.githubusercontent.com/99652577/184173703-e58b9a61-fc22-459c-8f87-f4d1484ccf01.png)
 
 4.เมื่อ next ไปเรื่อยๆจะขึ้นหน้านี้และให้กด install เพื่อติดตั้งโปรแกรม
+
 ![image](https://user-images.githubusercontent.com/99652577/184173725-58b8bd0a-8603-444e-9971-838482b4bc50.png)
 
 5.เมื่อติดตั้งเสร็จให้ตั้งค่าเลือกไปที่ extension
@@ -135,6 +138,7 @@ git config --global user.email “อีเมลที่เราใช้ส�
 
 
 Cloud for App Deployment
+
 การสมัคร Azure เข้าไปที่เว็บ https://azure.microsoft.com/en-us/
 
 ![image](https://user-images.githubusercontent.com/99652577/184173843-d26e8187-a308-4c79-9964-8e576b262298.png)
@@ -146,3 +150,47 @@ Cloud for App Deployment
 2.ล็อคอินโดยใช้ hotmail
  
 การติดตั้ง frame work
+
+1. ให้ติดตั้ง android studio
+
+<img width="960" alt="image" src="https://user-images.githubusercontent.com/99652577/184186142-28548832-1ef7-4e36-9824-ab677f54d765.png">
+
+2. ติดตั้ง andriod sdk
+
+![image](https://user-images.githubusercontent.com/99652577/184186576-4a2fbe29-d759-474d-aa73-adb17981314a.png)
+
+3.สร้าง environment 
+
+3.1 เข้า change my environment variables 
+
+3.2 กด new แล้วสร้าง ANDROID_HOME 
+
+<img width="465" alt="image" src="https://user-images.githubusercontent.com/99652577/184188783-0d905d1e-218c-4287-9f12-00c6335f491e.png">
+
+4. เพิ่ม path 
+
+4.1 เข้า change my environment variables 
+
+4.2 กด path แล้ว edit และทำการเพิ่ม %LOCALAPPDATA%\Android\Sdk\platform-tools
+
+<img width="465" alt="image" src="https://user-images.githubusercontent.com/99652577/184193936-52a7b922-0704-41c5-9dcc-4422a381ed33.png">
+
+5.สร้าง โปรเจก
+
+5.1 พิม npx react-native init YourprojectName ลงใน terminal ของ vscode
+
+<img width="303" alt="image" src="https://user-images.githubusercontent.com/99652577/184192718-d944ce4b-69b0-4f2a-8223-85bf60fbcd6d.png">
+
+วิธีการ run
+
+พิม npx react-native start
+
+<img width="318" alt="image" src="https://user-images.githubusercontent.com/99652577/184191957-fbfc0dca-6f92-49b9-a6df-96bec1d3ebc6.png">
+
+พิม npx react-native run-android
+
+<img width="308" alt="image" src="https://user-images.githubusercontent.com/99652577/184192214-1b628614-86df-409b-9a1e-80a1565d9634.png">
+
+
+
+
