@@ -145,4 +145,4 @@ Cloud for App Deployment
 
 2.ล็อคอินโดยใช้ hotmail
  
-
+การติดตั้ง frame work
