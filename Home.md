@@ -1,4 +1,5 @@
-1. Source Code depository หรือ Source Code Control จะมี2ตัวคือ
+1. Source Code depository หรือ Source Code Control
+
 1.1 Github
 
 วิธีการสมัคร
