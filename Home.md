@@ -1,4 +1,6 @@
-1.Github
+1. Source Code depository หรือ Source Code Control จะมี2ตัวคือ
+1.1 Github
+
 วิธีการสมัคร
  
 ![image](https://user-images.githubusercontent.com/99652577/184172812-cec36ab2-baf4-4ada-96d1-5c1dd0aba34c.png)
@@ -46,7 +48,7 @@
 
 11. github จะให้เราเลือกว่าจะใช้แบบไหนและเมื่อกดอันใดอันนึงก็เป็นอันเสร็จสิ้น
  
-2.Git
+1.2 Git
  
 ![image](https://user-images.githubusercontent.com/99652577/184173312-b6a7b5f2-9d07-4365-9506-d7526aecdda4.png)
 
@@ -81,8 +83,72 @@ git config --global user.name “ชื่อตามต้องการ”
 
 git config --global user.email “อีเมลที่เราใช้สมัคร GitHub Account”
  
+2. Cloud for App Deployment
+
+2.1 Azure
+
+การสมัคร Azure เข้าไปที่เว็บ https://azure.microsoft.com/en-us/
+
+![image](https://user-images.githubusercontent.com/99652577/184173843-d26e8187-a308-4c79-9964-8e576b262298.png)
+
+1.กด sign in ด้านขวาบน
+ 
+![image](https://user-images.githubusercontent.com/99652577/184173862-62adda79-675c-4857-a4f3-fd0ec4b332b9.png)
+
+2.ล็อคอินโดยใช้ hotmail
+
+3. Development Framework
+
+การติดตั้ง framework
+
+1. ให้ติดตั้ง android studio
+
+<img width="960" alt="image" src="https://user-images.githubusercontent.com/99652577/184186142-28548832-1ef7-4e36-9824-ab677f54d765.png">
+
+2. ติดตั้ง andriod sdk
+
+![image](https://user-images.githubusercontent.com/99652577/184186576-4a2fbe29-d759-474d-aa73-adb17981314a.png)
+
+3.สร้าง environment 
+
+3.1 เข้า change my environment variables 
+
+3.2 กด new แล้วสร้าง ANDROID_HOME 
+
+<img width="465" alt="image" src="https://user-images.githubusercontent.com/99652577/184188783-0d905d1e-218c-4287-9f12-00c6335f491e.png">
+
+4. เพิ่ม path 
+
+4.1 เข้า change my environment variables 
+
+4.2 กด path แล้ว edit และทำการเพิ่ม %LOCALAPPDATA%\Android\Sdk\platform-tools
+
+<img width="465" alt="image" src="https://user-images.githubusercontent.com/99652577/184193936-52a7b922-0704-41c5-9dcc-4422a381ed33.png">
+
+5.สร้าง โปรเจก
+
+5.1 พิม npx react-native init YourprojectName ลงใน terminal ของ vscode
+
+<img width="303" alt="image" src="https://user-images.githubusercontent.com/99652577/184192718-d944ce4b-69b0-4f2a-8223-85bf60fbcd6d.png">
+
+วิธีการ run
+
+พิม npx react-native start
+
+<img width="318" alt="image" src="https://user-images.githubusercontent.com/99652577/184191957-fbfc0dca-6f92-49b9-a6df-96bec1d3ebc6.png">
+
+พิม npx react-native run-android
+
+<img width="308" alt="image" src="https://user-images.githubusercontent.com/99652577/184192214-1b628614-86df-409b-9a1e-80a1565d9634.png">
+
+<img width="212" alt="image" src="https://user-images.githubusercontent.com/99652577/184194584-9601a5e8-791a-42d7-bb88-3599b8a14ecb.png">
+
+4.Software Tools and Library
+
+4.1 node.js
 
 ติดตั้ง node.js
+
 1.กดโหลด version ที่คนใช้เยอะ
  
 ![image](https://user-images.githubusercontent.com/99652577/184173557-5c6d6e83-b369-462b-8376-d9ae89bdf63a.png)
@@ -90,6 +156,8 @@ git config --global user.email “อีเมลที่เราใช้ส�
 2.ทำการติดตั้ง node.js
  
 ![image](https://user-images.githubusercontent.com/99652577/184173625-d46421e2-305d-4711-a44a-72b228123bd7.png)
+
+4.2 Visual Studio code
 
 ติดตั้ง Visual Studio code
  
@@ -135,65 +203,3 @@ git config --global user.email “อีเมลที่เราใช้ส�
 
 10.เมื่อเลือกเสร็จแล้วให้ทำการกด push
  
-
-
-Cloud for App Deployment
-
-การสมัคร Azure เข้าไปที่เว็บ https://azure.microsoft.com/en-us/
-
-![image](https://user-images.githubusercontent.com/99652577/184173843-d26e8187-a308-4c79-9964-8e576b262298.png)
-
-1.กด sign in ด้านขวาบน
- 
-![image](https://user-images.githubusercontent.com/99652577/184173862-62adda79-675c-4857-a4f3-fd0ec4b332b9.png)
-
-2.ล็อคอินโดยใช้ hotmail
- 
-การติดตั้ง frame work
-
-1. ให้ติดตั้ง android studio
-
-<img width="960" alt="image" src="https://user-images.githubusercontent.com/99652577/184186142-28548832-1ef7-4e36-9824-ab677f54d765.png">
-
-2. ติดตั้ง andriod sdk
-
-![image](https://user-images.githubusercontent.com/99652577/184186576-4a2fbe29-d759-474d-aa73-adb17981314a.png)
-
-3.สร้าง environment 
-
-3.1 เข้า change my environment variables 
-
-3.2 กด new แล้วสร้าง ANDROID_HOME 
-
-<img width="465" alt="image" src="https://user-images.githubusercontent.com/99652577/184188783-0d905d1e-218c-4287-9f12-00c6335f491e.png">
-
-4. เพิ่ม path 
-
-4.1 เข้า change my environment variables 
-
-4.2 กด path แล้ว edit และทำการเพิ่ม %LOCALAPPDATA%\Android\Sdk\platform-tools
-
-<img width="465" alt="image" src="https://user-images.githubusercontent.com/99652577/184193936-52a7b922-0704-41c5-9dcc-4422a381ed33.png">
-
-5.สร้าง โปรเจก
-
-5.1 พิม npx react-native init YourprojectName ลงใน terminal ของ vscode
-
-<img width="303" alt="image" src="https://user-images.githubusercontent.com/99652577/184192718-d944ce4b-69b0-4f2a-8223-85bf60fbcd6d.png">
-
-วิธีการ run
-
-พิม npx react-native start
-
-<img width="318" alt="image" src="https://user-images.githubusercontent.com/99652577/184191957-fbfc0dca-6f92-49b9-a6df-96bec1d3ebc6.png">
-
-พิม npx react-native run-android
-
-<img width="308" alt="image" src="https://user-images.githubusercontent.com/99652577/184192214-1b628614-86df-409b-9a1e-80a1565d9634.png">
-
-<img width="212" alt="image" src="https://user-images.githubusercontent.com/99652577/184194584-9601a5e8-791a-42d7-bb88-3599b8a14ecb.png">
-
-
-
-
-
